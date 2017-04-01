@@ -13,9 +13,9 @@ The grid system also supports data-attributes for features such as zero-padding 
 ### Columns
 The structure of the column grid is based on 12 columns. Column are measured and controlled with class names. For example, in `.flex__md__6`, "md" refers to the break-point at which the column begins to adhere to measurements, while "6" represents the column measurement. Columns are grouped into rows.
 
-| base class  | breakpoint  | width  |
-|-------------|-------------|--------|
-| .flex__     | md__        | 6      |
+| Base class  | Breakpoint  | Column width |
+|-------------|-------------|--------------|
+| .flex__     | md__        | 6            |
 
 ### Containers
 
