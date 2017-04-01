@@ -55,6 +55,7 @@ You can use as many `.flex__layout` containers as you want per page. They will s
 </div>
 ```
 ### Nested columns
+Not only can you mix and match columns within a row, but you can also nest rows within columns. Placing a `.flex__layout` row within a column will allow you to sub-divide the layout by an additional 12 columns.
 
 ![](http://54.67.20.20/static/docs/layouts__nested.png)
 ```html
