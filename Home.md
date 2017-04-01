@@ -18,7 +18,7 @@
 </div>
 ```
 
-![](http://54.67.20.20/static/docs/layout__full.png)
+![](http://54.67.20.20/static/docs/layouts__full.png)
 
 ```html
 
@@ -32,7 +32,7 @@
 </div>
 ```
 
-![](http://54.67.20.20/static/docs/layout__sidebar.png)
+![](http://54.67.20.20/static/docs/layouts__sidebar.png)
 
 ```html
 
@@ -46,4 +46,4 @@
 </div>
 ```
 
-![](http://54.67.20.20/static/docs/layout__sidebar__reverse.png)
+![](http://54.67.20.20/static/docs/layouts__sidebar__reverse.png)
