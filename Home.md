@@ -8,7 +8,7 @@
 * data-attributes
 
 ### Columns
-The structure of the column grid is based on 12 columns, 1 wrapper per row, and 1 container for all rows. Each column receives a class name that identifies the minimum-width of activation (smallest is `xs`, `sm`, `md`, `lg`, `xl`), followed by a column width, `1` through `12`.
+The structure of the column grid is based on 12 columns. Each column is specifically named, such as `.flex__sm__6`. "sm" refers to the break-point at which the column begins to adhere to its width, while "6" represents the column width.
 
 Each column is wrapped by a container, `.flex__layout` and they are all wrapped by `.flex__container`
 
