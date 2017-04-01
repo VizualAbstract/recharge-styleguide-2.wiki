@@ -10,6 +10,7 @@
 [View page](http://54.67.20.20/grid-system)
 
 ### Full-width
+This will be your go-to layout for nearly all templates. All settings pages, most lists and full-page forms
 ![](http://54.67.20.20/static/docs/layouts__full.png)
 ```html
 <div class="flex__container">
@@ -21,6 +22,7 @@
 ```
 
 ### Sidebar & Content
+Very rarely will this be used, but it's here when needed
 ![](http://54.67.20.20/static/docs/layouts__sidebar.png)
 ```html
 <div class="flex__container">
@@ -34,6 +36,7 @@
 ```
 
 ### Sidebar & Content - Reversed
+Adding `flex-reverse="true"` to the `.flex__container` element will flip the order of the columns. This remains true on all layouts, those built with the flex grid system
 ![](http://54.67.20.20/static/docs/layouts__sidebar__reverse.png)
 ```html
 <div class="flex__container" flex-reverse="true">
