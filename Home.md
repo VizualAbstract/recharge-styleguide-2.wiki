@@ -3,9 +3,9 @@
 
 ## Flex grid
 [View examples](http://54.67.20.20/grid-system)
-* 12-columns
-* fluid
-* data-attributes
+The flex grid is a 12-column layout system with rows and containers. It's purpose is to allow extensive control over the presentation of content. It can be defined per break point, allowing you to optimize layouts for mobile, tablet, desktop, and extra-wide displays.
+
+The grid system also supports data-attributes for features such as zero-padding layouts, reverse order and setting a maximum width.
 
 ### Columns
 The structure of the column grid is based on 12 columns. Each column is specifically named, such as `.flex__sm__6`. "sm" refers to the break-point at which the column begins to adhere to its width, while "6" represents the column width. Columns are grouped into rows.
