@@ -9,9 +9,9 @@
 ## Layouts
 [View examples](http://54.67.20.20/grid-system)
 
-Layouts provide a simpler, copy-paste approach to building page foundations. They address the most frequently-required layouts in the app: a full-width layout and a side-bar + content layout. These can be modified with attributes to restrict width, remove horizontal padding, or reverse the column order.
+Layouts provide a simpler, standardized foundation. They address the most frequently-required layouts in the app: a full-width layout and a side-bar + content layout. These can be modified with attributes to restrict width, remove horizontal padding, or reverse the column order.
 
-Layouts have also been optimized for our pre-defined breakpoints, including: mobile, tablet, desktop and extra-wide displays
+Layouts are optimized at pre-defined breakpoints, optimized for mobile, tablet, desktop and extra-wide displays.
 
 ### Full-width
 This will be your go-to layout for nearly all templates. All settings pages, most lists and full-page forms
