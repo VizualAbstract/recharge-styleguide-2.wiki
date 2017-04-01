@@ -9,7 +9,7 @@
 ## Layouts
 [View examples](http://54.67.20.20/grid-system)
 
-Layouts provide a simpler, standardized foundation. They're provided for our most common page layouts: a full-width layout and a side-bar + content layout. These can be modified with attributes to restrict width, remove horizontal padding, or reverse the column order.
+Layouts provide a simpler, standardized foundation. They're provided for our most common page layouts: a full-width layout and a sidebar + content layout. These can be modified with attributes to restrict width, remove horizontal padding, or reverse the column order.
 
 Layouts are optimized at pre-defined breakpoints, optimized for mobile, tablet, desktop and extra-wide displays.
 
@@ -27,7 +27,7 @@ This will be your go-to layout for nearly all templates. All settings pages, mos
 </div>
 ```
 
-### Side-bar + Content
+### Sidebar + Content
 Very rarely will this be used, but it's here when needed
 
 ![](http://54.67.20.20/static/docs/layouts__sidebar.png)
@@ -44,7 +44,7 @@ Very rarely will this be used, but it's here when needed
 </div>
 ```
 
-### Side-bar + Content (Reversed)
+### Sidebar + Content (Reversed)
 Adding `flex-reverse="true"` to the `.flex__container` element will flip the order of the columns. This can also be used on custom, flex grid-based layouts
 
 ![](http://54.67.20.20/static/docs/layouts__sidebar__reverse.png)
