@@ -8,6 +8,8 @@
 * data-attributes
 
 ### Columns
+The layout is based on 12-columns and can be mixed and matched accordingly. Each column class begins with `.flex__`, then the minimum-width at which it adheres to its structure. In this case, `xs__`, followed by the column-width it flex to `1`.
+
 ![](http://54.67.20.20/static/docs/layouts__grid.png)
 ```html
 <div class="flex__container">
