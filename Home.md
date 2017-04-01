@@ -2,9 +2,18 @@
 [View styleguide](http://54.67.20.20)
 
 ## Flex grid
+[View examples](http://54.67.20.20/grid-system)
 * 12-columns
 * fluid
 * data-attributes
+
+### Columns
+![](http://54.67.20.20/static/docs/layouts__grid.png)
+
+### Nested columns
+![](http://54.67.20.20/static/docs/layouts__nested.png)
+
+
 
 ## Layouts
 [View examples](http://54.67.20.20/grid-system)
