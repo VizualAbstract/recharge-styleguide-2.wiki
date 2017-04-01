@@ -7,7 +7,7 @@
 * data-attributes
 
 ## Layouts
-[View page](http://54.67.20.20/grid-system)
+[View examples](http://54.67.20.20/grid-system)
 
 Layouts provide a simpler, copy-paste approach to building page foundations. They address the most frequently-required layouts in the app: a full-width layout and a side-bar + content layout. These can be modified with attributes to restrict width, remove horizontal padding, or reverse the column order.
 
