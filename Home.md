@@ -95,7 +95,7 @@ Not only can you mix and match columns within a row, but you can also nest rows 
 
 Layouts provide a simpler, standardized foundation. They're provided for our most common page layouts: a full-width layout and a sidebar + content layout. These can be modified with attributes to restrict width, remove horizontal padding, or reverse the column order.
 
-Layouts are optimized at pre-defined breakpoints, optimized for mobile, tablet, desktop and extra-wide displays.
+Layouts are optimized at pre-defined breakpoints, optimized for mobile, tablet, desktop and extra-wide displays. They also include vertical-padding for spacing between navbar and footer.
 
 ### Full-width
 This will be your go-to layout for nearly all templates. All settings pages, most lists and full-page forms
