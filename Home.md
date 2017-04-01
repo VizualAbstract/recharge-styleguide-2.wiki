@@ -5,6 +5,8 @@
 [View examples](http://54.67.20.20/grid-system)
 The flex grid is a 12-column layout system with rows and containers. It's purpose is to allow extensive control over the presentation of content. It can be defined per break point, allowing you to optimize layouts for mobile, tablet, desktop, and extra-wide displays.
 
+![](http://54.67.20.20/static/docs/layouts__grid.png)
+
 The grid system also supports data-attributes for features such as zero-padding layouts, reverse order and setting a maximum width.
 
 ### Columns
@@ -14,7 +16,7 @@ Each row can be divided up to 12. For example, you can have 6 sets of 2-width co
 
 You can use as many `.flex__layout` containers as you want per page. They will stack on top of each other, but they must be contained by a single `.flex__container` wrapper.
 
-![](http://54.67.20.20/static/docs/layouts__grid.png)
+![](http://54.67.20.20/static/docs/layouts__columns.png)
 ```html
 <div class="flex__container">
 	<div class="flex__layout">
