@@ -8,7 +8,9 @@
 * data-attributes
 
 ### Columns
-The layout is based on 12-columns and can be mixed and matched accordingly. Each column class begins with `.flex__`, then the minimum-width at which it adheres to its structure. In this case, `xs__`, followed by the column-width it flex to `1`.
+The structure of the column grid is based on 12 columns, 1 wrapper per row, and 1 container for all rows. Each column receives a class name that identifies the minimum-width of activation (smallest is `xs`, `sm`, `md`, `lg`, `xl`), followed by a column width, `1` through `12`.
+
+Each column is wrapped by a container, `.flex__layout` and they are all wrapped by `.flex__container`
 
 ![](http://54.67.20.20/static/docs/layouts__grid.png)
 ```html
