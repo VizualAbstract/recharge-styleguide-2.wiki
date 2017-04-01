@@ -9,10 +9,74 @@
 
 ### Columns
 ![](http://54.67.20.20/static/docs/layouts__grid.png)
-
+```html
+<div class="flex__container">
+	<div class="flex__layout">
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+		<div class="flex__xs__1">...</div>
+	</div>
+	<div class="flex__layout">
+		<div class="flex__xs__2">...</div>
+		<div class="flex__xs__2">...</div>
+		<div class="flex__xs__2">...</div>
+		<div class="flex__xs__2">...</div>
+		<div class="flex__xs__2">...</div>
+		<div class="flex__xs__2">...</div>
+	</div>
+	<div class="flex__layout">
+		<div class="flex__xs__8">...</div>
+		<div class="flex__xs__4">...</div>
+	</div>
+	<div class="flex__layout">
+		<div class="flex__xs__4">...</div>
+		<div class="flex__xs__4">...</div>
+		<div class="flex__xs__4">...</div>
+	</div>
+	<div class="flex__layout">
+		<div class="flex__xs__6">...</div>
+		<div class="flex__xs__6">...</div>
+	</div>
+</div>
+```
 ### Nested columns
-![](http://54.67.20.20/static/docs/layouts__nested.png)
 
+![](http://54.67.20.20/static/docs/layouts__nested.png)
+```html
+<div class="flex__container flex--visible">
+	<div class="flex__layout">
+		<div class="flex__xs__4">
+			...
+		</div>
+		<div class="flex__xs__8">
+			<div class="flex__layout">
+				<div class="flex__xs__4">...</div>
+				<div class="flex__xs__4">...</div>
+				<div class="flex__xs__4">...</div>
+			</div>
+			<div class="flex__layout">
+				<div class="flex__xs__4">...</div>
+				<div class="flex__xs__8">
+					<div class="flex__layout">
+						<div class="flex__xs__2">...</div>
+						<div class="flex__xs__8">...</div>
+						<div class="flex__xs__2">...</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+```
 
 
 ## Layouts
