@@ -21,7 +21,7 @@ This will be your go-to layout for nearly all templates. All settings pages, mos
 <div class="flex__container">
 	<div class="flex__layout">
 		<div class="flex__full">
-			<!-- page content -->
+			...
 		</div>
 	</div>
 </div>
@@ -35,10 +35,10 @@ Very rarely will this be used, but it's here when needed
 <div class="flex__container">
 	<div class="flex__layout">
 		<div class="flex__sidebar">
-			<!-- page sidebar -->
+			...
 		</div>
 		<div class="flex__content">
-			<!-- page content -->
+			...
 		</div>
 	</div>
 </div>
@@ -52,10 +52,10 @@ Adding `flex-reverse="true"` to the `.flex__container` element will flip the ord
 <div class="flex__container" flex-reverse="true">
 	<div class="flex__layout">
 		<div class="flex__sidebar">
-			<!-- page sidebar -->
+			...
 		</div>
 		<div class="flex__content">
-			<!-- page content -->
+			...
 		</div>
 	</div>
 </div>
