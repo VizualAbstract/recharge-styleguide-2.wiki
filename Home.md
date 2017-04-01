@@ -7,9 +7,10 @@
 * data-attributes
 
 ## Layouts
+[View page](http://54.67.20.20/grid-system)
 
 ### Full-width
-[View page](http://54.67.20.20/grid-system)
+![](http://54.67.20.20/static/docs/layouts__full.png)
 ```html
 <div class="flex__container">
 	<div class="flex__layout">
@@ -18,11 +19,10 @@
 	</div>
 </div>
 ```
-![](http://54.67.20.20/static/docs/layouts__full.png)
 
 ### Sidebar & Content
+![](http://54.67.20.20/static/docs/layouts__sidebar.png)
 ```html
-
 <div class="flex__container">
 	<div class="flex__layout">
 		<div class="flex__sidebar">
@@ -32,9 +32,9 @@
 	</div>
 </div>
 ```
-![](http://54.67.20.20/static/docs/layouts__sidebar.png)
 
 ### Sidebar & Content - Reversed
+![](http://54.67.20.20/static/docs/layouts__sidebar__reverse.png)
 ```html
 <div class="flex__container" flex-reverse="true">
 	<div class="flex__layout">
@@ -45,4 +45,3 @@
 	</div>
 </div>
 ```
-![](http://54.67.20.20/static/docs/layouts__sidebar__reverse.png)
