@@ -21,7 +21,7 @@ The structure of the column grid is based on 12 columns. Column are measured and
 
 Each row can be made up of columns totaling 12. For example, you can have 6 sets of 2-width columns in a row, or a single 8-width column together with a 4-width column. These column sets are grouped together with a `.flex__layout` container.
 
-| .flex__layout                           |
+|.flex__layout|             |             |
 |-------------|-------------|-------------|
 |.flex__sm__6 |.flex__sm__2 |.flex__sm__4 |
 
