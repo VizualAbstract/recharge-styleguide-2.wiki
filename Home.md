@@ -27,7 +27,7 @@ This will be your go-to layout for nearly all templates. All settings pages, mos
 </div>
 ```
 
-### Sidebar & Content
+### Sidebar + Content
 Very rarely will this be used, but it's here when needed
 
 ![](http://54.67.20.20/static/docs/layouts__sidebar.png)
@@ -44,7 +44,7 @@ Very rarely will this be used, but it's here when needed
 </div>
 ```
 
-### Sidebar & Content - Reversed
+### Sidebar + Content - Reversed
 Adding `flex-reverse="true"` to the `.flex__container` element will flip the order of the columns. This can also be used on custom, flex grid-based layouts
 
 ![](http://54.67.20.20/static/docs/layouts__sidebar__reverse.png)
