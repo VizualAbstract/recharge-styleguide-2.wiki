@@ -3,6 +3,7 @@
 
 ## Flex grid
 [View examples](http://54.67.20.20/grid-system)
+
 The flex grid is a 12-column layout system with rows and containers. It's purpose is to allow extensive control over the presentation of content. It can be defined per break point, allowing you to optimize layouts for mobile, tablet, desktop, and extra-wide displays.
 
 ![](http://54.67.20.20/static/docs/layouts__grid.png)
