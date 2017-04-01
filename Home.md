@@ -15,9 +15,10 @@ The structure of the column grid is based on 12 columns. Column are measured and
 
 Each row can be divided up to 12. For example, you can have 6 sets of 2-width columns in a row, or a single 8-width column together with a 4-width column. These column sets are grouped together with a `.flex__layout` container.
 
+![](http://54.67.20.20/static/docs/layouts__columns.png)
+
 You can use as many `.flex__layout` containers as you want per page. They will stack on top of each other, but they must be contained by a single `.flex__container` wrapper.
 
-![](http://54.67.20.20/static/docs/layouts__columns.png)
 ```html
 <div class="flex__container">
 	<div class="flex__layout">
