@@ -11,7 +11,7 @@ The flex grid is a 12-column layout system with rows and containers. It's purpos
 The grid system also supports data-attributes for features such as zero-padding layouts, reverse order and setting a maximum width.
 
 ### Columns
-The structure of the column grid is based on 12 columns. Column are measured and controlled with class names. For example, in `.flex__md__6`, "md" refers to the break-point at which the column begins to adhere to measurements, while "6" represents the column span to calculate the measurement. Columns are grouped by layout rows.
+The structure of the column grid is based on 12 columns. Column are measured and controlled with class names. For example, in `.flex__md__6`, "md" refers to the break-point at which the column begins to adhere to measurements, while "6" represents the column span to calculate the measurement.
 
 | Base class  | Breakpoint  | Column span  |
 |-------------|-------------|--------------|
@@ -19,7 +19,7 @@ The structure of the column grid is based on 12 columns. Column are measured and
 
 ### Layout rows
 
-Each row can be made up of columns totaling a span of 12. For example, you can have 6 sets of 2-span columns in a row, or a single 8-span column together with a 4-span column. These column sets are grouped together with a `.flex__layout` container.
+Columns are grouped by layout rows. Each row can be made up of columns totaling a span of 12. For example, you can have 6 sets of 2-span columns in a row, or a single 8-span column together with a 4-span column. These column sets are grouped together with a `.flex__layout` container.
 
 <table>
 	<tr>
