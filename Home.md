@@ -1,8 +1,6 @@
 # Styleguide v2
 
-[Repo](https://github.com/SocalProofit/styleguide/tree/v2)
-
-[View styleguide](http://rechargepayments.com/styleguide/v2)
+[Repo](https://github.com/SocalProofit/styleguide/tree/v2) | [View styleguide](http://rechargepayments.com/styleguide/v2)
 
 ## Flex grid
 [View examples](http://rechargepayments.com/styleguide/v2/grid-system.php)
