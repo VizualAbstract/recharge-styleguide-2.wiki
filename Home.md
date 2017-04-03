@@ -5,7 +5,7 @@
 ## Flex grid
 [View examples](http://rechargepayments.com/styleguide/v2/grid-system.php)
 
-The flex grid is a 12-column layout system with rows and containers. It's purpose is to allow extensive control over the presentation of content. It can be defined at each break point, allowing it to be optimized for mobile, tablet, desktop, and extra-wide displays.
+The flex grid is a 12-column layout system with rows and containers. Its purpose is to allow extensive control over the presentation of content. It can be defined at each break point, allowing it to be optimized for mobile, tablet, desktop, and extra-wide displays.
 
 ![](http://rechargepayments.com/styleguide/v2/static/docs/layouts__grid.png)
 
